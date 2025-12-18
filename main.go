@@ -28,7 +28,7 @@ var games []game = make([]game, 0, 255)
 
 // var log *slog.Logger = slog.New(slog.NewTextHandler(os.Stdout, nil)) don't think it will be needed for now
 
-const port int = 6969
+const PORT int = 8000
 
 // TODO: Implement Logging system and use that instead of panics (cuz its terrible rn)
 
@@ -127,6 +127,6 @@ func main() {
 	http.HandleFunc("/sendstate", sendState)
 	http.HandleFunc("/newgame", newGame)
 
-	fmt.Printf("Starting server on port %d\n", port)
-	http.ListenAndServe(":6969", nil)
+	fmt.Printf("Starting server on port %d\n", PORT)
+	http.ListenAndServe(":8000", nil)
 }
